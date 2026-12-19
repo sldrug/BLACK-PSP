@@ -1,0 +1,42 @@
+name: Сообщить об ошибке
+description: Проблема в игре, при сборке или установке
+body:
+- type: markdown
+  attributes:
+    value: Сообщение будет видно всем. Скройте личные данные. Не прикладывайте ISO, файлы игры или сохранения.
+- type: dropdown
+  id: platform
+  attributes:
+    label: Где произошла ошибка?
+    options:
+    - PSP
+    - PPSSPP
+    - PAKStudio (Windows)
+    - Установка на карту
+    - Другое
+  validations:
+    required: true
+- type: textarea
+  id: symptom
+  attributes:
+    label: Что произошло?
+    description: Укажите миссию и ориентир или приведите текст ошибки. На GitHub можно приложить снимок экрана.
+    placeholder: На Мосту возле автобуса провалился сквозь настил.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Как повторить?
+    description: Опишите действия перед ошибкой. Если сбой разовый, так и напишите.
+    placeholder: Начал с контрольной точки, обошёл автобус справа и прижался к ограждению.
+  validations:
+    required: false
+- type: input
+  id: setup
+  attributes:
+    label: Модель и версии
+    description: Укажите версию игры и прошивку PSP, версию PPSSPP или PAKStudio и Windows.
+    placeholder: BLACK 1.0, PSP-3008, 6.61, Normal, Classic
+  validations:
+    required: false

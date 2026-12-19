@@ -1,0 +1,14 @@
+name: Share feedback
+description: A quick impression or a suggestion for the game
+body:
+- type: markdown
+  attributes:
+    value: This report will be public. Hide personal details. Keep disc images, game files and saves private.
+- type: textarea
+  id: message
+  attributes:
+    label: What did you enjoy or what would you change?
+    description: A sentence or two is enough. Feel free to mention your PSP model or emulator.
+    placeholder: Stick aiming feels good on my PSP-3008. I would like slightly larger prompts.
+  validations:
+    required: true

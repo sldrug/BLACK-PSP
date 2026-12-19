@@ -1,0 +1,42 @@
+name: Report a bug
+description: Something went wrong while playing, building or installing BLACK
+body:
+- type: markdown
+  attributes:
+    value: This report will be public. Hide personal details. Keep disc images, game files and saves private.
+- type: dropdown
+  id: platform
+  attributes:
+    label: Where did it happen?
+    options:
+    - PSP
+    - PPSSPP
+    - PAKStudio (Windows)
+    - Transfer to memory stick
+    - Other
+  validations:
+    required: true
+- type: textarea
+  id: symptom
+  attributes:
+    label: What happened?
+    description: Name the mission and a landmark, or paste the error message. You can attach a screenshot on GitHub.
+    placeholder: I fell through the road on Graznei Bridge near the bus.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can we reproduce it?
+    description: List the actions just before the problem. If it only happened once, say so.
+    placeholder: I resumed at the checkpoint, went around the right side of the bus and walked along the railing.
+  validations:
+    required: false
+- type: input
+  id: setup
+  attributes:
+    label: Device and versions
+    description: Include the game version and your PSP firmware, PPSSPP version or PAKStudio and Windows versions.
+    placeholder: BLACK 1.0, PSP-3008, 6.61, Normal, Classic
+  validations:
+    required: false
