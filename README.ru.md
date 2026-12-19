@@ -1,6 +1,6 @@
 [![BLACK для PSP · Трейлер 1.0, 45 секунд](media/black-psp.jpg)](https://youtu.be/lSN4aMBp1PY)
 
-**[Скачать PAKStudio 0.2.5](https://github.com/sldrug/BLACK-PSP/releases/download/v1.0.1/PAKStudio-0.2.5-BLACK-1.0-win64.zip)** · [Трейлер](https://youtu.be/lSN4aMBp1PY) · [English](README.md)
+**[Скачать PAKStudio 0.2.6](https://github.com/sldrug/BLACK-PSP/releases/download/v1.0.2/PAKStudio-0.2.6-BLACK-1.0-win64.zip)** · [Трейлер](https://youtu.be/lSN4aMBp1PY) · [English](README.md)
 
 **BLACK PSP 1.0** — все восемь миссий на PSP и в PPSSPP. Это неофициальный порт на PAKEngine. В ZIP лежит конвертер для Windows. Для сборки нужен ваш образ диска **BLACK (USA) для PS2, `SLUS-21376`, версия 1.00**.
 
@@ -10,7 +10,7 @@
 2. **Соберите игру.** Укажите ISO и пустую папку на ПК. Выберите **Папка PSP → Скомпилировать**.
 3. **Запустите BLACK.** На PSP с поддержкой homebrew освободите 3 ГиБ. Скопируйте `EBOOT.PBP` и **все семь PAK** в `PSP/GAME/BLACKPSP/`. Безопасно извлеките диск в Windows и откройте **Игра → Memory Stick → BLACK**. В **PPSSPP** достаточно открыть `EBOOT.PBP` из папки сборки.
 
-[Установка в GIF](Guide.md#установка) · [Что изменилось](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.1)
+[Установка в GIF](Guide.md#установка) · [Что изменилось](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.2)
 
 **При обновлении** сначала сохраните копию папки `BLACKPSP` на ПК. Замените только восемь файлов игры. Оставьте профиль и настройки на месте.
 

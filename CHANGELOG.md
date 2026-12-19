@@ -3,6 +3,13 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [PAKStudio 0.2.6 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.2)
+
+- Fixed `Resource mismatch vertices` and `Resource mismatch cards` at 90%. Existing installations need no changes.
+- PAKStudio now shows verified updates in the center of the window at startup. Choose **Later** to keep working.
+- Исправлены ошибки `Resource mismatch vertices` и `Resource mismatch cards` на 90%. Если игра уже запускается, пересобирать её не нужно.
+- При запуске PAKStudio уведомление о проверенной новой версии появляется в центре окна. Установку можно отложить.
+
 ## [PAKStudio 0.2.5 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.1)
 
 - Fixed a Windows build failure that reported `Resource mismatch rig50_models` on some CPUs. Weapon animations now use a separate process with consistent math settings. Integrity checks remain enabled.
