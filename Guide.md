@@ -7,6 +7,8 @@
 
 ## Setup
 
+**Check your model first.** BLACK 1.0 needs more RAM than a PSP-1000 provides. The port was tested on a PSP-3008 and in PPSSPP.
+
 Extract the entire PAKStudio ZIP. Run PAKStudio.exe and choose EN. Use your own BLACK USA PS2 image, SLUS-21376 version 1.00. Allow 12 GiB free on the PC and 3 GiB on the memory stick. Choose an empty output folder on the PC, select **PSP FOLDER**, then **COMPILE**. The animation uses sample paths and skips the wait.
 
 If your disc image is in a 7z archive, install 7-Zip. The archive must contain a single ISO and have no password.
@@ -20,6 +22,8 @@ Keep the program folder and disc image for future builds. To work offline, disab
 ![Transfer](media/copy-en.gif)
 
 ## Установка
+
+**Сначала проверьте модель.** Для BLACK 1.0 на PSP-1000 недостаточно оперативной памяти. Порт проверен на PSP-3008 и в PPSSPP.
 
 Распакуйте ZIP целиком, запустите PAKStudio.exe и выберите RU. Нужен ваш образ диска PS2 BLACK USA, SLUS-21376 версии 1.00. Подготовьте 12 ГиБ на компьютере и 3 ГиБ на карте. Укажите пустую папку на ПК. Нажмите **Папка PSP**, затем **Скомпилировать**. В анимации показаны примерные пути, ожидание сокращено.
 

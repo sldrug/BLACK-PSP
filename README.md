@@ -1,6 +1,6 @@
 [![BLACK for PSP · 45-second launch trailer](media/black-psp.jpg)](https://youtu.be/lSN4aMBp1PY)
 
-**[Download PAKStudio 0.2.6](https://github.com/sldrug/BLACK-PSP/releases/download/v1.0.2/PAKStudio-0.2.6-BLACK-1.0-win64.zip)** · [Trailer](https://youtu.be/lSN4aMBp1PY) · [Русский](README.ru.md)
+**[Download PAKStudio 0.2.7](https://github.com/sldrug/BLACK-PSP/releases/download/v1.0.3/PAKStudio-0.2.7-BLACK-1.0-win64.zip)** · [Trailer](https://youtu.be/lSN4aMBp1PY) · [Русский](README.ru.md)
 
 **BLACK PSP 1.0** brings all eight campaign missions to PSP and PPSSPP in an unofficial port built on PAKEngine. The ZIP contains a Windows converter. It builds the game locally from your own **BLACK (USA) PS2 disc image, SLUS-21376, version 1.00**.
 
@@ -10,7 +10,7 @@
 2. **Build the game.** Select your ISO and an empty folder on your PC. Choose **PSP folder → Compile**.
 3. **Launch BLACK.** On a homebrew-enabled PSP, allow 3 GiB of free space. Copy `EBOOT.PBP` and **all seven PAK files** to `PSP/GAME/BLACKPSP/`. Safely eject the drive and open **Game → Memory Stick → BLACK**. In **PPSSPP**, open `EBOOT.PBP` directly from the output folder.
 
-[Follow the illustrated setup guide](Guide.md#setup) · [What's new](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.2)
+[Follow the illustrated setup guide](Guide.md#setup) · [What's new](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3)
 
 **Updating?** Back up your entire `BLACKPSP` folder first. Replace only the eight game files. Keep your saves and settings.
 
@@ -26,7 +26,7 @@
 
 Choose **Classic** to move with the stick or **Swapped** to look around with it. Hold **L** to aim with the stick and press **R** to fire. [Full controls and settings](CONTROLS.md)
 
-**BLACK PSP 1.0** was tested on **PSP-3008** and in **PPSSPP**. PSP-1000 support is unconfirmed. [Test coverage and known issues](KNOWN-ISSUES.md)
+**BLACK PSP 1.0** was tested on **PSP-3008** and in **PPSSPP**. **PSP-1000 is unsupported.** The game needs more memory than this model has. [Test coverage and known issues](KNOWN-ISSUES.md)
 
 ## Bugs and feedback
 

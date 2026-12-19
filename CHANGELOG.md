@@ -3,6 +3,13 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [PAKStudio 0.2.7 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3)
+
+- Fixed `Resource mismatch hud` at 90%. Label rendering no longer depends on Windows fonts.
+- **View log**, **Cancel** and **Build again** work after dismissing the update window. Logs open inside PAKStudio.
+- Исправлена остановка на 90% с ошибкой `Resource mismatch hud`. Системные шрифты больше не влияют на сборку.
+- После закрытия окна обновлений снова доступны журнал, отмена и повторная сборка. Журнал открывается в PAKStudio.
+
 ## [PAKStudio 0.2.6 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.2)
 
 - Fixed `Resource mismatch vertices` and `Resource mismatch cards` at 90%. Existing installations need no changes.
