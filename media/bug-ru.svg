@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="40" viewBox="0 0 148 40" role="img" aria-label="Сообщить о баге">
+<title>Сообщить о баге</title>
+<rect x=".5" y=".5" width="147" height="39" rx="6" fill="#e4bd7f" stroke="#ab8954"/>
+<g transform="translate(9 9) scale(.88)" stroke="#191715" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 22 21H2Z M12 9v5 M12 17v.4"/></g>
+<text x="35" y="24.5" font-family="Arial, sans-serif" font-weight="bold" font-size="12" fill="#191715">Сообщить о баге</text>
+</svg>
