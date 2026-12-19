@@ -3,6 +3,12 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [PAKStudio 0.2.5 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.1)
+
+- Fixed a Windows build failure that reported `Resource mismatch rig50_models` on some CPUs. Weapon animations now use a separate process with consistent math settings. Integrity checks remain enabled.
+- Исправлена остановка сборки на некоторых ПК при проверке анимаций оружия. Версия игры осталась 1.0. Если игра уже работает, её можно не пересобирать.
+- Keep `EBOOT.PBP` and `FPGUNS.PAK` together when updating. При обновлении берите оба файла из одной сборки.
+
 ## 1.0 · PAKStudio 0.2.4
 
 - Eight campaign missions, four difficulties and two layouts for the PSP’s single analog stick.
