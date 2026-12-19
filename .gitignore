@@ -1,0 +1,23 @@
+# Keep player data, release assets and local credentials outside this repository.
+*.iso
+*.cso
+*.7z
+*.zip
+*.PAK
+*.pak
+*.PBP
+*.pbp
+*.prx
+*.ELF
+*.DAT
+*.SAV
+*.RAW
+*.LOG
+*.pem
+*.key
+*.dpapi
+.env*
+*.exe
+*.dll
+Thumbs.db
+.DS_Store
