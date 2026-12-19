@@ -32,7 +32,7 @@ Choose **Classic** to move with the stick or **Swapped** to look around with it.
 
 [![Report a bug](media/bug.svg)](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml) [![Share feedback](media/feedback.svg)](https://github.com/sldrug/BLACK-PSP/issues/new?template=feedback.yml)
 
-Sign in to GitHub and check the [issue list](https://github.com/sldrug/BLACK-PSP/issues). If someone reported the same problem, add a comment. Otherwise choose a form, enter a title, fill in the details and select **Submit new issue**. Reports are public.
+Sign in to GitHub and check the [issue list](https://github.com/sldrug/BLACK-PSP/issues). If someone reported the same problem, add a comment. Otherwise choose a form, enter a title, fill in the details and select **Create**. Reports are public.
 
 [Project updates](https://t.me/PortPAK_Dev)
 

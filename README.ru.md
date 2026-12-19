@@ -32,7 +32,7 @@
 
 [![Сообщить об ошибке](media/bug-ru.svg)](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug-ru.yml) [![Оставить отзыв](media/feedback-ru.svg)](https://github.com/sldrug/BLACK-PSP/issues/new?template=feedback-ru.yml)
 
-Войдите в GitHub и проверьте [список обращений](https://github.com/sldrug/BLACK-PSP/issues). Если проблема уже есть, добавьте комментарий. Иначе выберите форму, введите заголовок, заполните поля и нажмите **Submit new issue**. Сообщение будет видно всем.
+Войдите в GitHub и проверьте [список обращений](https://github.com/sldrug/BLACK-PSP/issues). Если проблема уже есть, добавьте комментарий. Иначе выберите форму, введите заголовок, заполните поля и нажмите **Create**. Сообщение будет видно всем.
 
 [Новости проекта](https://t.me/PortPAK_Dev)
 
