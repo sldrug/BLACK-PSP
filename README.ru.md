@@ -1,8 +1,10 @@
 [![BLACK для PSP · Трейлер 1.0, 45 секунд](media/black-psp.jpg)](https://youtu.be/lSN4aMBp1PY)
 
-**[Скачать PAKStudio 0.2.7](https://github.com/sldrug/BLACK-PSP/releases/download/v1.0.3/PAKStudio-0.2.7-BLACK-1.0-win64.zip)** · [Трейлер](https://youtu.be/lSN4aMBp1PY) · [English](README.md)
+**[Скачать PAKStudio 0.3.0](https://github.com/sldrug/BLACK-PSP/releases/download/v1.1/PAKStudio-0.3.0-BLACK-1.1-win64.zip)** · [Трейлер](https://youtu.be/lSN4aMBp1PY) · [English](README.md)
 
-**BLACK PSP 1.0** — все восемь миссий на PSP и в PPSSPP. Это неофициальный порт на PAKEngine. В ZIP лежит конвертер для Windows. Для сборки нужен ваш образ диска **BLACK (USA) для PS2, `SLUS-21376`, версия 1.00**.
+**BLACK PSP 1.1** — все восемь миссий на PSP и в PPSSPP. Это неофициальный порт на PAKEngine. В ZIP лежит конвертер для Windows. Для сборки нужен ваш образ диска **BLACK (USA) для PS2, `SLUS-21376`, версия 1.00**.
+
+**Играете в 1.0?** [Обновите PAKStudio и пересоберите игру](Update.md#ru) из того же ISO. В 1.1 появились семь языков, субтитры к роликам, новые подсказки, оптика 2× и 5× и исправления оружия.
 
 ## ![Быстрый старт](media/quick-ru.jpg)
 
@@ -10,7 +12,7 @@
 2. **Соберите игру.** Укажите ISO и пустую папку на ПК. Выберите **Папка PSP → Скомпилировать**.
 3. **Запустите BLACK.** На PSP с поддержкой homebrew освободите 3 ГиБ. Скопируйте `EBOOT.PBP` и **все семь PAK** в `PSP/GAME/BLACKPSP/`. Безопасно извлеките диск в Windows и откройте **Игра → Memory Stick → BLACK**. В **PPSSPP** достаточно открыть `EBOOT.PBP` из папки сборки.
 
-[Установка в GIF](Guide.md#установка) · [Что изменилось](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3)
+[Установка в GIF](Guide.md#установка) · [Что изменилось](CHANGELOG.md) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1)
 
 **При обновлении** сначала сохраните копию папки `BLACKPSP` на ПК. Замените только восемь файлов игры. Оставьте профиль и настройки на месте.
 
@@ -26,7 +28,7 @@
 
 В **Classic** стик отвечает за движение, в **Swapped** за обзор. Удерживайте **L**, чтобы прицелиться стиком, и нажимайте **R** для стрельбы. [Все кнопки и настройки](CONTROLS.md)
 
-**BLACK PSP 1.0** протестирована на **PSP-3008** и в **PPSSPP**. **PSP-1000 не поддерживается.** Игре нужно больше памяти, чем есть у этой модели. [Что проверено и известные проблемы](KNOWN-ISSUES.md)
+**BLACK PSP** протестирована на **PSP-3008** и в **PPSSPP**. **PSP-1000 не поддерживается.** Игре нужно больше памяти, чем есть у этой модели. [Что проверено и известные проблемы](KNOWN-ISSUES.md)
 
 ## Ошибки и отзывы
 

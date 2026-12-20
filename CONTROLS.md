@@ -1,13 +1,10 @@
-# BLACK PSP 1.0 · Управление / Controls
-
-[English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
-
+# BLACK PSP 1.1 · Управление / Controls
 
 ## Выбор схемы / Choosing a layout
 
-**RU** · Выберите **START MISSION**, миссию и сложность. На экране **CONTROL LAYOUT** переключайте схемы кнопками **← / →** на крестовине. Анимация подсвечивает стик или кнопки и показывает на экране миниатюрной PSP, что происходит с камерой. **×** сохраняет выбор, **○** возвращает назад без изменений. Миссии открываются по порядку.
+**RU** · При первом запуске выберите язык, затем схему управления. На экране **CONTROL LAYOUT** переключайте схемы кнопками **← / →** на крестовине. Анимация подсвечивает стик или кнопки и показывает на экране миниатюрной PSP, что происходит с камерой. **×** сохраняет выбор, **○** возвращает назад без изменений. Миссии открываются по порядку.
 
-**EN** · Choose **START MISSION**, a mission and a difficulty. On **CONTROL LAYOUT**, press **← / →** on the D-pad to switch layouts. The preview highlights the stick or buttons and shows the effect on the miniature PSP screen. Press **×** to save or **○** to go back without changes. Missions unlock in order.
+**EN** · On first launch, choose your language, then your controls. On **CONTROL LAYOUT**, press **← / →** on the D-pad to switch layouts. The preview highlights the stick or buttons and shows the effect on the miniature PSP screen. Press **×** to save or **○** to go back without changes. Missions unlock in order.
 
 | Управление / Input | CLASSIC | SWAPPED |
 |---|---|---|
@@ -36,7 +33,7 @@ Arrows refer to the D-pad. For combinations, hold **L** first.
 | L + ↓ | Удар вблизи | Melee attack |
 | L + ← | Подобрать или обменять оружие по подсказке | Pick up or swap a weapon when prompted |
 | L + → | Бросить гранату при наличии, миссии 2–8 | Throw a grenade if available in missions 2–8 |
-| L + SELECT | Установить или снять найденный совместимый глушитель | Toggle a compatible suppressor once collected |
+| L + SELECT | Установить или снять глушитель. На снайперской винтовке переключить 2× и 5× | Toggle the suppressor or switch between 2× and 5× on the sniper rifle |
 | SELECT | Открыть или закрыть карту | Open or close the map |
 | START | Пауза или возврат в игру | Pause or resume |
 
@@ -75,3 +72,9 @@ For build errors, include your Windows version, input format and error message. 
 В главном меню нажмите □. Влево и вправо меняют модель, вверх и вниз выбирают клип. × ставит на паузу, продолжает или повторяет действие. L и R меняют кадр.
 
 Press □ in the main menu. Left and right change the model, up and down select a clip. Press × to pause, resume or replay. L and R step through frames.
+
+## Подсказки / Tips
+
+При первом доступном броске или использовании глушителя игра встанет на паузу. Для продолжения нажмите × или START. Удерживайте L и нажмите нужную кнопку. При перезарядке снайперской винтовки прицел временно скрывается.
+
+The game pauses the first time a grenade or compatible suppressor is available. Press × or START to resume. Hold L and tap the second button. The scope briefly lowers while the sniper rifle cycles.

@@ -3,6 +3,54 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [BLACK PSP 1.1 · PAKStudio 0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1)
+
+[Upgrade / Обновление](Update.md)
+
+**First launch and cutscenes**
+
+- Choose English, Russian, Czech, Polish, Ukrainian, Spanish or German at first launch. The game remembers your choice.
+- Next, choose a control layout. Classic uses the stick to move and the face buttons to look around. Swapped reverses those roles. Both layouts are saved, so you can start each mission without another prompt.
+- You can change the language and controls in Options from the main menu or while paused.
+- Story cutscenes now have optional subtitles. You can turn them on or off in Options or the pause menu. The original audio stays intact.
+- The first time you can use a grenade or suppressor, the game pauses for a short animated tip. Press × or START to resume. Hold L and tap D-pad Right to throw a grenade. Use L + SELECT to fit or remove a compatible suppressor.
+
+**Weapons**
+
+- Hold L on the Walther 2000 to zoom in at 2×. Tap SELECT to switch between 2× and 5×. The scope lowers while the bolt cycles and returns to your chosen zoom if you keep holding L.
+- Hold R for sustained automatic fire with the P90.
+- RPG rockets hold their course and M203 grenades follow an arc. Impacts cause a single explosion without extra bullet damage.
+- The M203 loads the next round during the firing cycle. The duplicate reload animation is gone.
+
+**Campaign and graphics**
+
+- Newly loaded characters, weapons and shadows fade in together. Turning the camera no longer restarts the fade.
+- Reduced flicker on warehouse walls and pier signs in the Shipyard and on the masonry at the Mission 3 gate. Fixed lighting along wall seams.
+- Optimized rendering in normal and scoped views while keeping nearby detail.
+- Fixed a problem reading mission events in Treneska.
+
+**Первый запуск и ролики**
+
+- При первом запуске выберите язык меню. Доступны английский, русский, чешский, польский, украинский, испанский и немецкий. Выбор сохраняется.
+- Сразу после языка выберите схему управления. В классической схеме стик отвечает за движение, кнопки справа за обзор. В альтернативной они меняются местами. Игра запомнит даже выбор стандартной схемы. Перед миссиями этот экран больше не появляется.
+- Сменить язык или управление можно в настройках главного меню и на паузе.
+- В сюжетных роликах появились переводные субтитры. Их можно отключить в настройках или на паузе. Озвучка осталась оригинальной.
+- При первом знакомстве с гранатой и глушителем игра ставится на паузу и показывает короткую анимацию. Нажмите × или START, чтобы продолжить. Для броска удерживайте L и нажмите → на крестовине. Для установки или снятия совместимого глушителя нажмите L + SELECT.
+
+**Оружие**
+
+- У Walther 2000 удерживайте L для увеличения 2×. Нажмите SELECT, чтобы переключаться между 2× и 5×. После выстрела прицел опускается на время работы затвора. Если продолжать удерживать L, выбранное увеличение вернётся.
+- P90 ведёт непрерывный автоматический огонь при удержании R.
+- У РПГ и M203 появился полёт снаряда. Ракета сохраняет курс, граната летит по дуге. При попадании происходит один взрыв без дополнительного пулевого урона.
+- M203 загружает следующую гранату прямо во время цикла выстрела. Убрана повторная анимация зарядки.
+
+**Кампания и графика**
+
+- Новые бойцы, их оружие и тени появляются плавнее. Поворот камеры не запускает этот эффект заново.
+- Уменьшено мерцание стен в ангарах Верфи, вывесок у причала и кладки у ворот в третьей миссии. Исправлено освещение на стыках стен.
+- Оптимизирована отрисовка при обычном обзоре и через оптику. Детализация вблизи сохранена.
+- Исправлено чтение данных событий в Тренеске.
+
 ## [PAKStudio 0.2.7 · BLACK PSP 1.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3)
 
 - Fixed `Resource mismatch hud` at 90%. Label rendering no longer depends on Windows fonts.

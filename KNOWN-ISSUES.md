@@ -1,13 +1,13 @@
-# BLACK PSP 1.0 · Известные проблемы / Known issues
+# BLACK PSP 1.1 · Известные проблемы / Known issues
 
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
 ## Русский
 
-При ошибке `Resource mismatch hud` откройте [0.2.7](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3), выберите прежний ISO и пустую выходную папку. Если сборка снова остановится, пришлите только последнюю строку ошибки без личных данных.
+При ошибке `Resource mismatch hud` откройте [0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1), выберите прежний ISO и пустую выходную папку. Если сборка снова остановится, пришлите только последнюю строку ошибки без личных данных.
 
-Игрок проверил 1.0 на PSP-3008. Восемь миссий подряд на Normal прошли на более ранней сборке. Полный проход публичной 1.0 с чистого профиля на приставке пока не подтверждён. [Сообщить об ошибке](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug-ru.yml)
+В личной сборке 1.1 проверена игра на PSP-3008. В PPSSPP все восемь глав пройдены на четырёх сложностях с записанным вводом. На дальних границах объектов возможно мерцание. [Сообщить об ошибке](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug-ru.yml)
 
 Новые анимации и звук проверялись в PPSSPP и на ПК. Громкость и баланс могут отличаться от PS2. **PSP-1000 не поддерживается.** Игре нужно больше памяти, чем есть у этой модели.
 
@@ -22,9 +22,9 @@
 
 ## English
 
-If PAKStudio reports `Resource mismatch hud`, use [0.2.7](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.0.3) with the same ISO and an empty output folder. If it fails again, share only the last error line with personal details removed.
+If PAKStudio reports `Resource mismatch hud`, use [0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1) with the same ISO and an empty output folder. If it fails again, share only the last error line with personal details removed.
 
-A player tested 1.0 on PSP-3008. The full eight-mission Normal run on hardware used an earlier build. A full run of the public 1.0 build from a clean profile on hardware is still unconfirmed. [Report a bug](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml)
+The developer played a personal 1.1 build on a PSP-3008. In PPSSPP, recorded inputs completed all eight chapters on all four difficulties. Some distant edges may shimmer. [Report a bug](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml)
 
 Animation and sound checks use PPSSPP and a PC. Levels and mix may differ from PS2. **PSP-1000 is unsupported.** The game needs more memory than this model has.
 
