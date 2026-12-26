@@ -9,6 +9,6 @@ body:
   attributes:
     label: What did you enjoy or what would you change?
     description: A sentence or two is enough. Feel free to mention your PSP model or emulator.
-    placeholder: Stick aiming feels good on my PSP-3008. I would like slightly larger prompts.
+    placeholder: The hints are useful. I would like bigger text on the handheld screen.
   validations:
     required: true
