@@ -1,50 +1,49 @@
-# BLACK PSP 1.1 · Setup / Установка
+# BLACK PSP 1.2 · Setup / Установка
 
-[English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
-
-
-[Controls / Управление](CONTROLS.md) · [Known issues / Ограничения](KNOWN-ISSUES.md)
+[English](#setup) · [Русский](#ru) · [Controls / Управление](CONTROLS.md) · [Update / Обновление](Update.md)
 
 ## Setup
 
-Already playing? [Update from 1.0 and keep your saves](Update.md#en).
+### 1. Prepare your PC
 
-**Check your model first.** BLACK 1.1 needs more RAM than a PSP-1000 provides. The port was tested on a PSP-3008 and in PPSSPP.
+[Download PAKStudio 0.4.0](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip) and extract it to a new folder. Use Windows 10/11 x64. Allow **12 GiB free** for a folder build from an ISO, including 8 GiB for temporary files. Leave more space when unpacking a 7z archive or creating a ZIP. If your system drive is full, select **Working folder → Change** and choose a different drive.
 
-Extract the entire PAKStudio ZIP. Run PAKStudio.exe and choose EN. Use your own BLACK USA PS2 image, SLUS-21376 version 1.00. Allow 12 GiB free on the PC and 3 GiB on the memory stick. Choose an empty output folder on the PC, select **PSP FOLDER**, then **COMPILE**. The animation uses sample paths and skips the wait.
+Use your own BLACK (USA) PS2 image, **SLUS-21376, revision 1.00**. For 7z input install 7-Zip and use a single ISO without password protection. If you already play 1.1, [make a backup first](Update.md#en).
 
-If your disc image is in a 7z archive, install 7-Zip. The archive must contain a single ISO and have no password.
+### 2. Choose your PSP and compile
 
-![Build](media/build-en.gif)
+Run `PAKStudio.exe` and select **EN**. The first selector is the PSP model. The second controls the output format. Select your image and a new output folder on the PC. Choose **PSP FOLDER → COMPILE**. The screenshots show where to find the model buttons.
 
-Back up BLACKPSP on your PC. Copy EBOOT.PBP and all seven PAK files into PSP/GAME/BLACKPSP on the card. Keep existing saves and settings. Safely eject the drive and launch BLACK from Game → Memory Stick. In PPSSPP, open EBOOT.PBP directly.
+| PSP-2000 / 3000 · 64 MiB | PSP-1000 Beta · 32 MiB |
+| --- | --- |
+| [![Standard profile](media/builder-en-3000.png)](media/builder-en-3000.png) | [![Beta profile](media/builder-en-1000.png)](media/builder-en-1000.png) |
+| EBOOT.PBP + 7 PAK files | EBOOT.PBP + 7 PAK files + RAM32.PAK |
 
-Keep the program folder and disc image for future builds. To work offline, disable automatic update checks in **Updates**.
+### 3. Play
 
-![Transfer](media/copy-en.gif)
+If you chose ZIP, extract the output first. Open `PSP/GAME/BLACKPSP` inside the output folder. Copy that entire game folder to the same location on a homebrew-enabled PSP. Allow **3 GiB** on the memory card. Eject safely. Go to **Game → Memory Stick → BLACK**. Press **×** to confirm your language, then your controls.
 
-## Установка
+In PPSSPP, use the standard profile by default. To test the beta, select PSP-1000 in the emulator and use the matching build. Open the generated `EBOOT.PBP`. The original PS2 image is only used on the PC during conversion.
 
-Уже играете? [Переход с 1.0 с сохранением прогресса](Update.md#ru).
+## RU
 
-**Сначала проверьте модель.** Для BLACK 1.1 на PSP-1000 недостаточно оперативной памяти. Порт проверен на PSP-3008 и в PPSSPP.
+### 1. Подготовьте ПК
 
-Распакуйте ZIP целиком, запустите PAKStudio.exe и выберите RU. Нужен ваш образ диска PS2 BLACK USA, SLUS-21376 версии 1.00. Подготовьте 12 ГиБ на компьютере и 3 ГиБ на карте. Укажите пустую папку на ПК. Нажмите **Папка PSP**, затем **Скомпилировать**. В анимации показаны примерные пути, ожидание сокращено.
+[Скачайте PAKStudio 0.4.0](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip) и распакуйте в новую папку. Нужна Windows 10/11 x64. При сборке из ISO в папку оставьте **12 ГиБ** свободного места, из них 8 ГиБ для временных файлов. Для распаковки 7z и создания ZIP потребуется дополнительное место. Если на системном диске тесно, выберите **Рабочая папка → Изменить** и укажите другой диск.
 
-Если образ упакован в 7z, установите 7-Zip. Подходит архив без пароля с одним ISO.
+Поддерживается собственный образ BLACK (USA) для PS2, **SLUS-21376, версия 1.00**. Для архива 7z установите 7-Zip. В архиве должен быть один ISO без пароля. Если уже играете в 1.1, [сначала сделайте резервную копию](Update.md#ru).
 
-![Сборка](media/build-ru.gif)
+### 2. Выберите модель и соберите игру
 
-Сохраните прежнюю папку BLACKPSP на компьютере. Перенесите EBOOT.PBP и семь PAK в PSP/GAME/BLACKPSP на карте. Не удаляйте настройки и сохранения. Безопасно извлеките диск. Запустите BLACK через «Игра → Memory Stick». В PPSSPP откройте EBOOT.PBP из папки результата.
+Откройте `PAKStudio.exe` и нажмите **RU**. Вверху выберите модель приставки, укажите образ и новую папку назначения на ПК. В нижней части окна выберите **ПАПКА PSP → СКОМПИЛИРОВАТЬ**. Нажмите на картинку, чтобы посмотреть расположение кнопок.
 
-Сохраните программу и образ для следующих сборок. Автопроверку обновлений можно отключить в разделе **Обновления**, чтобы собирать игру без интернета.
+| PSP-2000 / 3000 · 64 МиБ | PSP-1000 Beta · 32 МиБ |
+| --- | --- |
+| [![Обычная версия](media/builder-ru-3000.png)](media/builder-ru-3000.png) | [![Бета-версия](media/builder-ru-1000.png)](media/builder-ru-1000.png) |
+| EBOOT.PBP и 7 файлов PAK | EBOOT.PBP, 7 файлов PAK и RAM32.PAK |
 
-![Установка](media/copy-ru.gif)
+### 3. Запустите BLACK
 
-## Control layout / Схема управления
+Если выбрали ZIP, распакуйте результат. В папке назначения откройте `PSP/GAME/BLACKPSP`. Скопируйте папку игры по тому же пути на карту PSP с поддержкой homebrew. Подготовьте **3 ГиБ** свободного места на карте. После безопасного извлечения выберите **Игра → Memory Stick → BLACK**. При первом запуске кнопкой **×** подтвердите язык, затем управление.
 
-Use ← or → and confirm with ×. CLASSIC uses the stick for movement. SWAPPED uses it for looking around.
-
-Выберите схему стрелками ← или → и подтвердите кнопкой ×. В CLASSIC стик отвечает за ходьбу, в SWAPPED за обзор.
-
-![Controls](media/layout.gif)
+В PPSSPP обычно подходит сборка для PSP-2000 / 3000. Для проверки беты выберите в эмуляторе PSP-1000 и откройте `EBOOT.PBP` из соответствующей сборки. Образ PS2 нужен только конвертеру на ПК.

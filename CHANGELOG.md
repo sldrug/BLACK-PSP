@@ -3,6 +3,84 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [BLACK PSP 1.2 · PAKStudio 0.4.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.2)
+
+[Upgrade / Обновление](Update.md) · [Trailer](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update.mp4) · [Трейлер](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update-RU.mp4)
+
+
+### Что изменилось
+
+#### Оружие и управление
+
+- У обычного и серебряного M249 лента и затвор теперь останавливаются после последнего выстрела. При ручном прицеливании игра может показать одного противника у перекрестия детальнее, в том числе в оптике 2× и 5×.
+
+- **M16A2 получила подствольный M203.** Удерживайте **L** и нажмите **→** на крестовине. После трёх выстрелов четвёртое нажатие взводит механизм, пятое снова стреляет. Для огня из винтовки нажмите **R**. С другим оружием **L + →** бросает ручную гранату.
+- **Глушитель** можно установить или снять через **L + SELECT** или на паузе. Отпустите L, нажмите **START** и на пункте «Продолжить» нажмите **L**.
+- Первая пуля очереди летит в точку прицеливания. Дальше действуют разброс и отдача конкретного оружия. При захвате цели руки и ствол поворачиваются вместе. Автоприцел доступен только от бедра на лёгкой и обычной сложности.
+- При удержании **L** увеличение стало слабее, в том числе у РПГ. У Walther 2000 **L + SELECT** переключает 2× и 5×.
+
+#### Изображение, звук и языки
+
+- **Контраст** от −2 до +2 доступен в меню «Настройки → Изображение» и на паузе. По умолчанию 0. Оружие и интерфейс сохраняют свои цвета.
+- Теперь видны трассеры своих и встречных выстрелов. В стерео слышно, с какой стороны пролетела пуля. Вспышки освещают стены, бойцов и дым. При попаданиях разлетаются искры, пыль и осколки.
+- Обновлены освещение и облака во всех восьми миссиях, тени и блики на 31 модели оружия. При перезарядке фон плавно теряет резкость, руки и прицел остаются в фокусе.
+- Уменьшено мерцание стен и потолков при поворотах, металлической обшивки Литейной и дальних конструкций Моста. Целые и разрушенные модели ряда бочек и машин больше не накладываются друг на друга.
+- В меню, подсказках и субтитрах роликов теперь восемь языков — **французский**, английский, русский, чешский, польский, украинский, испанский и немецкий. Озвучка осталась оригинальной.
+
+#### Кампания
+
+- На улицах Вебленска появились ручные гранаты. В Тренеске восстановлены ворота КПП и подсказка. Разбейте ворота выстрелом, ударом **L + ↓** или взрывом. Гранаты больше не исчезают при переходе между участками.
+- Вернули 336 пропущенных объектов в Тренеске и ещё 315 в шести главах, включая ограждения, машины, больничные койки и ящики. Теперь лучше видно, что преграждает путь. Границы уровней и условия заданий сохранены.
+- В Тивлизе и на Мосту патрули перестали возвращаться к пройденным точкам. При тревоге или обнаружении игрока они прерывают маршрут.
+- Сокращены паузы при смене оружия. Исправлен сбой загрузки при переходе на Верфь. При ошибке чтения модели оружия игра указывает проблемный файл.
+
+#### Как обновиться с 1.1
+
+1. Скопируйте всю папку `PSP/GAME/BLACKPSP` с карты на ПК. В PAKStudio 0.4.0 заново соберите игру из своего образа BLACK USA для PS2.
+2. Выберите **PSP-2000/3000** для 64 МиБ или **PSP-1000 Beta** для 32 МиБ. Скопируйте в прежнюю папку новый `EBOOT.PBP` и все семь файлов PAK. Для PSP-1000 нужен также `RAM32.PAK`. Не смешивайте комплекты.
+3. Оставьте сохранения и настройки на месте. В PPSSPP обе ранние сборки 1.2 загрузили профиль 1.1 со всеми восемью пройденными миссиями, статистикой, языком и управлением.
+
+**Ограничения.** На PSP-1000 возможны паузы при чтении карты. Дальние края иногда мерцают, а в тяжёлых боях возможны просадки частоты кадров. В PPSSPP на обоих профилях проверили исправление сбоя с гранатой в Тренеске из версии 1.1. На реальных приставках этот сценарий ещё предстоит проверить.
+
+---
+
+### What changed
+
+#### Weapons and controls
+
+- The belt and bolt now stop cycling after the last shot on both the standard and silver M249. When you aim manually, the game can draw one enemy near the crosshair in more detail, including at 2× and 5× zoom.
+
+- **The M16A2 now has an underbarrel M203.** Hold **L** and tap **D-pad Right**. After three shots, the fourth tap cycles the mechanism and the fifth fires again. **R** fires the rifle. With other weapons, **L + D-pad Right** throws a hand grenade.
+- **Suppressors** can now be fitted or removed from the pause menu. Let go of L, press **START** and tap **L** on **Continue**. **L + SELECT** still works.
+- The first bullet of a fresh burst goes where you're aiming. Subsequent shots follow the weapon's spread and recoil. Your hands and weapon now follow the target together. Aim assist only works when firing from the hip on Easy and Normal.
+- Holding **L** now zooms in less, including on the RPG. On the Walther 2000, **L + SELECT** switches between 2× and 5×.
+
+#### Graphics, sound and languages
+
+- Adjust **contrast** from −2 to +2 under **Options → Picture Setup** or while paused. The default is 0. Weapon and HUD colours stay unchanged.
+- Tracers show outgoing and incoming fire. In stereo, you can hear which side a bullet passes on. Muzzle flashes light up walls, characters and smoke. Impacts kick up sparks, dust and debris.
+- Updated lighting and clouds across all eight missions, with new shadows and reflections on 31 weapon models. The background gradually blurs during reloads while your hands and sights stay sharp.
+- Reduced flicker on walls and ceilings as you turn, on metal siding at the Foundry and on distant bridge structures. Fixed overlapping intact and damaged models on several barrels and vehicles.
+- **French** joins English, Russian, Czech, Polish, Ukrainian, Spanish and German for menus, tips and cutscene subtitles. The original voice tracks are unchanged.
+
+#### Campaign
+
+- Veblensk now has grenade pickups. Restored the checkpoint gate and its prompt in Treneska. Shoot it, hit it with **L + D-pad Down** or blow it up. Grenades stay in flight between areas.
+- Restored 336 missing objects in Treneska and another 315 across six missions, including fences, cars, hospital beds and crates. It's easier to see what's blocking your path. Level boundaries and objective requirements are unchanged.
+- Patrols at Tivliz Asylum and Graznei Bridge no longer turn back towards waypoints they've passed. Spotting you or hearing an alarm interrupts their patrol.
+- Reduced pauses when switching weapons. Fixed a loading failure on the way to Vratska Dockyard. If the game can't read a weapon model, it now names the affected file.
+
+#### Upgrading from 1.1
+
+1. Back up the entire `PSP/GAME/BLACKPSP` folder from your memory card to your PC. Rebuild the game in PAKStudio 0.4.0 using your own BLACK USA PS2 disc image.
+2. Choose **PSP-2000/3000** for 64 MiB or **PSP-1000 Beta** for 32 MiB. Copy the new `EBOOT.PBP` and all seven PAK files into the existing folder. PSP-1000 also needs `RAM32.PAK`. Keep the two builds separate.
+3. Leave your saves and settings in place. In PPSSPP, both earlier 1.2 builds loaded a 1.1 profile with all eight missions completed and kept its stats, language and control settings.
+
+**Known issues.** Memory Stick reads can cause pauses on PSP-1000. Distant edges may still shimmer and heavy firefights can slow down. Both PPSSPP profiles passed the Treneska grenade test with the fix from 1.1. This scenario still needs testing on physical PSPs.
+
+
+---
+
 ## [BLACK PSP 1.1 · PAKStudio 0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1)
 
 [Upgrade / Обновление](Update.md)

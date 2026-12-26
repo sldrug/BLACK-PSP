@@ -1,4 +1,4 @@
-# BLACK PSP 1.1 · Управление / Controls
+# BLACK PSP 1.2 · Управление / Controls
 
 ## Выбор схемы / Choosing a layout
 
@@ -32,7 +32,7 @@ Arrows refer to the D-pad. For combinations, hold **L** first.
 | L + ↑ | Использовать аптечку при неполном здоровье | Use a medkit when hurt |
 | L + ↓ | Удар вблизи | Melee attack |
 | L + ← | Подобрать или обменять оружие по подсказке | Pick up or swap a weapon when prompted |
-| L + → | Бросить гранату при наличии, миссии 2–8 | Throw a grenade if available in missions 2–8 |
+| L + → | На M16A2 выстрелить из подствольного M203. С другим оружием бросить ручную гранату, если она есть | Fire the M203 on the M16A2. With other weapons, throw a grenade if available |
 | L + SELECT | Установить или снять глушитель. На снайперской винтовке переключить 2× и 5× | Toggle the suppressor or switch between 2× and 5× on the sniper rifle |
 | SELECT | Открыть или закрыть карту | Open or close the map |
 | START | Пауза или возврат в игру | Pause or resume |
@@ -78,3 +78,17 @@ Press □ in the main menu. Left and right change the model, up and down select 
 При первом доступном броске или использовании глушителя игра встанет на паузу. Для продолжения нажмите × или START. Удерживайте L и нажмите нужную кнопку. При перезарядке снайперской винтовки прицел временно скрывается.
 
 The game pauses the first time a grenade or compatible suppressor is available. Press × or START to resume. Hold L and tap the second button. The scope briefly lowers while the sniper rifle cycles.
+
+## 1.2
+
+- **M16A2** · Удерживайте L и нажмите → для выстрела из подствольного M203.
+  После трёх выстрелов следующее нажатие взводит механизм.
+- **Глушитель** · На совместимом оружии можно обойтись без SELECT.
+  Нажмите START, оставьте «Продолжить» и нажмите L. Если L уже зажат, отпустите его.
+- **Контраст** · Меняйте от −2 до +2 в настройках изображения. Исходное значение 0.
+
+- **M16A2** · Hold L and tap → to fire the M203. After three shots, the next press
+  cycles the mechanism.
+- **Suppressor** · On compatible weapons, press START, highlight CONTINUE and tap L
+  as an alternative to SELECT. Release L first if you were already aiming.
+- **Contrast** · Choose a value from −2 to +2 in Options → Picture Setup. The default is 0.

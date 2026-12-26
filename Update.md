@@ -1,51 +1,33 @@
-# BLACK PSP 1.1 · Updating from 1.0 / Обновление с 1.0
+# BLACK PSP 1.1 → 1.2
 
-[English](#en) · [Русский](#ru)
+[English](#en) · [Русский](#ru) · [Setup / Установка](Guide.md)
 
 ## EN
 
-**Keep your saves.** Copy the entire `PSP/GAME/BLACKPSP` folder from your memory stick to a safe place on your PC. Use a separate working folder for the build.
+**Back up first.** Close BLACK and copy the entire `PSP/GAME/BLACKPSP` folder from the card to a safe place on the PC. Keep this copy separate from the build. In PPSSPP, save in game and back up your existing game folder. Load your in-game profile after updating instead of resuming an old emulator state.
 
-### 1. Update PAKStudio on Windows
+1. [Download PAKStudio 0.4.0 for Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip) and extract to a fresh folder. Updating the converter alone leaves the game on the PSP unchanged.
+2. Select your own **BLACK USA PS2 image, SLUS-21376, v1.00** again. Choose **PSP-2000 / 3000** or **PSP-1000 Beta**, a new empty output folder on the PC and **PSP FOLDER → COMPILE**. Wait for the build to finish.
+3. In the existing `PSP/GAME/BLACKPSP` folder, replace **only the game files** listed below with files from the same new build. Leave saves, settings and other files in place. Eject safely, open **BLACK** and check your profile and unlocked missions.
 
-Open PAKStudio and click **Update and restart**. If the prompt doesn’t appear, open **Updates**. You can also [download PAKStudio 0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1) and extract it to a new folder. The prompt shown below is from 0.2.7.
+| Target | Files to copy |
+| --- | --- |
+| PSP-2000 / 3000 | `EBOOT.PBP`, `FPGUNS.PAK`, `FRONT.PAK`, `MOTION.PAK`, `SECTOR.PAK`, `SOUND.PAK`, `STORY.PAK`, `WORLD.PAK` |
+| PSP-1000 Beta | The same eight **names** from the 1000 build, plus `RAM32.PAK` |
 
-![PAKStudio 0.2.7 update prompt](media/upgrade-110-en.png)
-
-### 2. Build BLACK 1.1
-
-Updating the converter alone leaves the game on the PSP unchanged. Use your original BLACK USA PS2 image (SLUS-21376, revision 1.00). Select the previous output folder on your PC or a new empty folder. Choose **PSP folder → Compile**. Allow 12 GiB free on the PC and wait for the build to finish.
-
-![Choose PSP folder and Compile](media/builder-110-en.png)
-
-### 3. Copy the eight game files
-
-Open `PSP/GAME/BLACKPSP` in the output. Copy **EBOOT.PBP and all seven PAK files** into `PSP/GAME/BLACKPSP` on your memory stick, replacing the matching files. Keep the existing folder and all saves and settings. Safely eject the drive and launch BLACK.
-
-**PPSSPP** · Update those same eight files in your existing game folder and open EBOOT.PBP.
-
-**Unknown installation?** Build to an empty PC folder and keep the original backup. If the USB connection drops, check the memory stick and restore your backup before playing.
+Keep builds separate. The executable differs between models. If something goes wrong, set the new folder aside and restore the whole backup. Keep any progress made after updating separate.
 
 ## RU
 
-**Сначала сохраните прогресс.** Скопируйте с карты всю папку `PSP/GAME/BLACKPSP` в надёжное место на ПК. Для сборки используйте другую папку.
+**Сначала сделайте резервную копию.** Закройте BLACK. Скопируйте всю папку `PSP/GAME/BLACKPSP` с карты в надёжное место на ПК. Для сборки используйте другую папку. В PPSSPP сохранитесь через меню игры и сделайте копию текущей папки игры. После обновления загрузите профиль в игре, а не старое состояние эмулятора.
 
-### 1. Обновите PAKStudio в Windows
+1. [Скачайте PAKStudio 0.4.0 для Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip) и распакуйте в новую папку. Само обновление конвертера оставляет игру на PSP без изменений.
+2. Снова укажите свой **образ BLACK USA для PS2, SLUS-21376, версия 1.00**. Выберите **PSP-2000 / 3000** или **PSP-1000 Beta**, новую пустую папку назначения на ПК и **ПАПКА PSP → СКОМПИЛИРОВАТЬ**. Дождитесь окончания сборки.
+3. В существующей папке `PSP/GAME/BLACKPSP` замените **только файлы из таблицы**. Сохранения, настройки и остальные файлы оставьте на месте. Безопасно извлеките карту, откройте **BLACK**, проверьте профиль и открытые миссии.
 
-Запустите PAKStudio и нажмите **Обновить и перезапустить**. Если предложение не появилось, откройте **Обновления**. Можно также [скачать PAKStudio 0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1) и распаковать в новую папку. Ниже показано окно версии 0.2.7.
+| Модель | Файлы для копирования |
+| --- | --- |
+| PSP-2000 / 3000 | `EBOOT.PBP`, `FPGUNS.PAK`, `FRONT.PAK`, `MOTION.PAK`, `SECTOR.PAK`, `SOUND.PAK`, `STORY.PAK`, `WORLD.PAK` |
+| PSP-1000 Beta | Восемь файлов с теми же **именами** из сборки для 1000 и дополнительный `RAM32.PAK` |
 
-![Предложение обновить PAKStudio](media/upgrade-110-ru.png)
-
-### 2. Соберите BLACK 1.1
-
-Обновление программы само по себе не меняет игру на PSP. Выберите свой прежний образ BLACK USA для PS2, SLUS-21376, ревизия 1.00. Укажите прежнюю папку сборки на ПК или новую пустую папку. Выберите **Папка PSP → Скомпилировать**. Оставьте 12 ГиБ свободного места на ПК и дождитесь завершения сборки.
-
-![Выбор режима сборки](media/builder-110-ru.png)
-
-### 3. Перенесите восемь файлов игры
-
-Откройте `PSP/GAME/BLACKPSP` в папке сборки. Скопируйте **EBOOT.PBP и все семь файлов PAK** в `PSP/GAME/BLACKPSP` на карте с заменой совпадающих файлов. Сохраните саму папку, настройки и файлы прогресса. Безопасно извлеките карту и запустите BLACK.
-
-**PPSSPP** · Обновите те же восемь файлов в папке игры и откройте EBOOT.PBP.
-
-**Программа не узнала старую версию?** Выберите пустую папку на ПК и сохраните резервную копию. При обрыве USB проверьте карту и восстановите копию до запуска игры.
+Не смешивайте сборки. У моделей разные исполняемые файлы. Если что-то пошло не так, сохраните новую папку отдельно и верните резервную копию целиком. Так останется копия прогресса, полученного после обновления.

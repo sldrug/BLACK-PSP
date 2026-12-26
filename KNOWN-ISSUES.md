@@ -1,38 +1,23 @@
-# BLACK PSP 1.1 · Известные проблемы / Known issues
+# BLACK PSP 1.2 · Known issues / Ограничения
 
-[English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
+[English](#en) · [Русский](#ru) · [Update / Обновление](Update.md)
 
+## EN
 
-## Русский
+- **PSP-1000 Beta.** Use the 32 MiB build including `RAM32.PAK`. Memory Stick reads can cause pauses. Keep a backup of your saves.
+- **Performance and visuals.** Heavy firefights can slow down. Some distant edges may still shimmer, particularly when turning. The trailer uses PPSSPP with detailed enemies throughout. When you aim manually, the game can draw one enemy near the crosshair in more detail, including at 2× and 5× zoom.
+- **Treneska.** Version 1.0 could crash when a grenade exploded near the caves. The fix introduced in 1.1 is included in 1.2. We repeated the throw in PPSSPP on both memory profiles, including after loading a checkpoint. If it still happens on a PSP, tell us the model, game version, location, weapon and whether you resumed from a checkpoint.
 
-При ошибке `Resource mismatch hud` откройте [0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1), выберите прежний ISO и пустую выходную папку. Если сборка снова остановится, пришлите только последнюю строку ошибки без личных данных.
+**What was tested.** Both 1.2 builds completed a recorded Normal run through all eight missions and 42 sectors in PPSSPP using the 32 and 64 MiB profiles. Both loaded a test save from 1.1. Frame rates and manual playthroughs on real PSPs remain unverified for this build.
 
-В личной сборке 1.1 проверена игра на PSP-3008. В PPSSPP все восемь глав пройдены на четырёх сложностях с записанным вводом. На дальних границах объектов возможно мерцание. [Сообщить об ошибке](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug-ru.yml)
+[Report a bug](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml) · Reports are public. Include the version and model. Keep personal information, ISO files, game data and saves private.
 
-Новые анимации и звук проверялись в PPSSPP и на ПК. Громкость и баланс могут отличаться от PS2. **PSP-1000 не поддерживается.** Игре нужно больше памяти, чем есть у этой модели.
+## RU
 
-- **Стыки пола.** После исправления в PPSSPP проверены 72 пары кадров из восьми миссий. На самой PSP нужна повторная проверка в движении. Особенно полезны примеры из последних миссий. Укажите ближайший ориентир и направление взгляда.
-- **Поражение.** Падение, титр **MISSION FAILED** и меню сверяли с записями BLACK USA в PCSX2. Время перехода проверяли при гибели игрока в ГУЛАГе. Для других причин провала миссии возможны отличия.
-- **Управление.** При сообщении о проблеме укажите схему **CLASSIC** или **SWAPPED** и держали ли вы **L**. Если видите **LAYOUT SAVE FAILED**, выбор схемы может не сохраниться после перезапуска.
-- **Кампания.** В насыщенных сценах возможны краткие просадки частоты кадров. При смене секторов может быть заметна подгрузка. Движение двери в ГУЛАГе и патруля в Тренеске может отличаться от оригинала PS2.
+- **PSP-1000 Beta.** Нужна сборка на 32 МиБ с файлом `RAM32.PAK`. Во время чтения карты возможны паузы. Сохраните резервную копию прогресса.
+- **Производительность и графика.** В тяжёлых боях возможны просадки. Края отдалённых объектов иногда мерцают при поворотах. В ролике из PPSSPP у бойцов на всех дистанциях повышенная детализация. При ручном прицеливании игра может показать одного противника у перекрестия детальнее, в том числе в оптике 2× и 5×.
+- **Тренеска.** В 1.0 взрыв гранаты у пещер мог привести к сбою. В 1.2 сохранили исправление из 1.1. В PPSSPP проверили броски на обоих профилях памяти, в том числе после загрузки контрольной точки. Если сбой повторится на приставке, укажите модель, версию игры, место, оружие и загружали ли вы сохранение.
 
-Конвертер поддерживает **BLACK USA для PS2, SLUS-21376, версия 1.00**. Другой регион, перевод или модификация могут изменить файлы. При несовпадении обязательных данных сборка остановится.
+**Что проверили.** Обе сборки 1.2 прошли в PPSSPP все восемь миссий и 42 сектора на Normal по записи управления с профилями 32 и 64 МиБ. Обе загрузили тестовое сохранение из 1.1. Замеры FPS и ручное прохождение этой сборки на реальных PSP ещё впереди.
 
-Перед обновлением скопируйте свою папку **BLACKPSP** на ПК. При обрыве USB прекратите перенос. Проверьте соединение и целостность файлов до запуска. В [памятке](CONTROLS.md) есть управление и советы по отправке отзывов.
-
-## English
-
-If PAKStudio reports `Resource mismatch hud`, use [0.3.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.1) with the same ISO and an empty output folder. If it fails again, share only the last error line with personal details removed.
-
-The developer played a personal 1.1 build on a PSP-3008. In PPSSPP, recorded inputs completed all eight chapters on all four difficulties. Some distant edges may shimmer. [Report a bug](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml)
-
-Animation and sound checks use PPSSPP and a PC. Levels and mix may differ from PS2. **PSP-1000 is unsupported.** The game needs more memory than this model has.
-
-- **Floor seams.** We checked the fix in 72 frame pairs across all eight missions in PPSSPP. We still need feedback on movement and turns on a real PSP. Examples from the later missions are especially helpful. Include the nearest landmark and the direction you were facing.
-- **Mission failure.** The fall, **MISSION FAILED** title and menu were compared with footage of BLACK USA running in PCSX2. Timing was measured for player deaths in the Gulag. Other mission failure conditions may differ.
-- **Controls.** If you report a problem, mention **CLASSIC** or **SWAPPED** and whether you were holding **L**. If **LAYOUT SAVE FAILED** appears, the game may forget your choice after a restart.
-- **Campaign.** Busy scenes may slow down. Short loading pauses can occur at sector boundaries. The Gulag door and the patrol in Treneska may behave differently from the PS2 original.
-
-The converter supports **BLACK USA for PS2, SLUS-21376, version 1.00**. Other regions, translations and modifications can change the files. Conversion stops if required data doesn't match.
-
-Back up your **BLACKPSP** folder to your PC before updating. If USB disconnects mid-transfer, stop the transfer. Check the connection and verify your files before launching. See [controls and feedback](CONTROLS.md) for reporting tips.
+[Сообщить об ошибке](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug-ru.yml) · Обращения видны всем. Укажите версию и модель. Скройте личные данные, не прикладывайте ISO, файлы игры и сохранения.
