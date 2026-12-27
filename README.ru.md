@@ -1,12 +1,14 @@
 [![BLACK PSP 1.2 · Обновление за 55 секунд](media/cover-ru.jpg)](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update-RU.mp4)
 
-**[Скачать PAKStudio 0.4.0 для Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip)** · [Смотреть трейлер · MP4](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update-RU.mp4) · [English](README.md)
+**[Скачать PAKStudio 0.4.1 для Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2.1/PAKStudio-0.4.1-BLACK-1.2.1-win64.zip)** · [Смотреть трейлер · MP4](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update-RU.mp4) · [English](README.md)
 
-# BLACK PSP 1.2
+# BLACK PSP 1.2.1
 
 Все восемь миссий кампании на PSP и в PPSSPP. Это независимый фанатский проект PortPAK на движке PAKEngine. В архиве конвертер для Windows. Он соберёт игру на вашем ПК из собственного **образа BLACK (USA) для PS2, SLUS-21376, версия 1.00**. Образ диска и готовая игра в архив не входят.
 
-**Уже играете в 1.1?** [Сделайте резервную копию и пересоберите игру](Update.md#ru). В 1.2 добавили **бета-версию для PSP-1000**, французское меню и субтитры, настройку контраста и новое освещение. У обычного и серебряного M249 лента и затвор теперь останавливаются после последнего выстрела. [Все изменения](CHANGELOG.md)
+**Итальянский стал девятым языком.** Выберите **Настройки → Язык → Italiano** для меню, целей, подсказок и субтитров в роликах. Субтитры можно включить в **Opzioni → Sottotitoli dei filmati**. Озвучка осталась прежней.
+
+**Уже играете в 1.2?** [Сделайте копию и пересоберите игру](Update.md#ru) для той же модели. В неизменённой 1.2 достаточно заменить `EBOOT.PBP`. [Все изменения](CHANGELOG.md)
 
 ## Быстрый старт
 
@@ -14,7 +16,7 @@
 2. **Выберите модель.** Для PSP-2000, PSP-3000 и обычной конфигурации PPSSPP оставьте **PSP-2000 / 3000**. Для первой модели с 32 МиБ выберите **PSP-1000 Beta**. Укажите ISO и пустую папку на ПК. Нажмите **ПАПКА PSP → СКОМПИЛИРОВАТЬ**.
 3. **Скопируйте игру** в `PSP/GAME/BLACKPSP/` на карте. Обеим версиям нужны `EBOOT.PBP` и семь файлов PAK. Для беты дополнительно нужен `RAM32.PAK`. Не смешивайте файлы разных сборок. Безопасно извлеките карту и откройте **Игра → Memory Stick → BLACK**. В PPSSPP откройте полученный `EBOOT.PBP`.
 
-[Инструкция со скриншотами](Guide.md#ru) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip.sha256) · [Тесты и ограничения](KNOWN-ISSUES.md#ru)
+[Инструкция со скриншотами](Guide.md#ru) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2.1/PAKStudio-0.4.1-BLACK-1.2.1-win64.zip.sha256) · [Тесты и ограничения](KNOWN-ISSUES.md#ru)
 
 ## Геймплей
 

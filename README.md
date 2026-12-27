@@ -1,12 +1,14 @@
 [![BLACK PSP 1.2 · Watch the update in 55 seconds](media/cover-en.jpg)](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update.mp4)
 
-**[Download PAKStudio 0.4.0 for Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip)** · [Watch the trailer · MP4](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update.mp4) · [Русский](README.ru.md)
+**[Download PAKStudio 0.4.1 for Windows](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2.1/PAKStudio-0.4.1-BLACK-1.2.1-win64.zip)** · [Watch the trailer · MP4](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update.mp4) · [Русский](README.ru.md)
 
-# BLACK PSP 1.2
+# BLACK PSP 1.2.1
 
 Play the eight-mission campaign on PSP or in PPSSPP. This unofficial PortPAK project uses PAKEngine. The download is a Windows converter that builds your personal copy from your own **BLACK (USA) PS2 disc image, SLUS-21376, revision 1.00**. The ZIP excludes the disc image and the ready-to-play game.
 
-**Still playing 1.1?** [Back up your saves and rebuild](Update.md#en). Version 1.2 adds a **PSP-1000 beta**, French menus and subtitles, adjustable contrast and new lighting. The belt and bolt now stop cycling after the last shot on both the standard and silver M249. [See all changes](CHANGELOG.md)
+**Italian is the ninth language.** Choose **Options → Language → Italiano** for menus, objectives, hints and cutscene subtitles. Turn subtitles on under **Opzioni → Sottotitoli dei filmati**. Audio is unchanged.
+
+**Already playing 1.2?** [Back up and rebuild](Update.md#en) for the same PSP model. Only `EBOOT.PBP` changes on an unmodified 1.2 installation. [All changes](CHANGELOG.md)
 
 ## Quick start
 
@@ -14,7 +16,7 @@ Play the eight-mission campaign on PSP or in PPSSPP. This unofficial PortPAK pro
 2. **Choose the target** in PAKStudio. Use **PSP-2000 / 3000** for a Slim or standard PPSSPP setup. Choose **PSP-1000 Beta** for the original 32 MiB handheld. Select the ISO and an empty output folder on the PC, then choose **PSP FOLDER → COMPILE**.
 3. **Copy the game** into `PSP/GAME/BLACKPSP/` on the memory card. Both builds need `EBOOT.PBP` and seven PAK files. The beta also needs `RAM32.PAK`. Keep each build together. Eject safely and launch **Game → Memory Stick → BLACK**. In PPSSPP, open the generated `EBOOT.PBP`.
 
-[Illustrated setup guide](Guide.md#setup) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/PAKStudio-0.4.0-BLACK-1.2-win64.zip.sha256) · [Test coverage and known issues](KNOWN-ISSUES.md#en)
+[Illustrated setup guide](Guide.md#setup) · [SHA-256](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2.1/PAKStudio-0.4.1-BLACK-1.2.1-win64.zip.sha256) · [Test coverage and known issues](KNOWN-ISSUES.md#en)
 
 ## Gameplay
 

@@ -1,4 +1,4 @@
-# BLACK PSP 1.2 · Управление / Controls
+# BLACK PSP 1.2.1 · Управление / Controls
 
 ## Выбор схемы / Choosing a layout
 

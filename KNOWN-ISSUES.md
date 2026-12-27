@@ -1,8 +1,10 @@
-# BLACK PSP 1.2 · Known issues / Ограничения
+# BLACK PSP 1.2.1 · Known issues / Ограничения
 
 [English](#en) · [Русский](#ru) · [Update / Обновление](Update.md)
 
 ## EN
+
+**1.2.1** adds Italian text. The existing Italian audio option covers the first briefing. On PSP-1000, the game reads assets from `RAM32.PAK` as needed. It never writes memory pages back to that file.
 
 - **PSP-1000 Beta.** Use the 32 MiB build including `RAM32.PAK`. Memory Stick reads can cause pauses. Keep a backup of your saves.
 - **Performance and visuals.** Heavy firefights can slow down. Some distant edges may still shimmer, particularly when turning. The trailer uses PPSSPP with detailed enemies throughout. When you aim manually, the game can draw one enemy near the crosshair in more detail, including at 2× and 5× zoom.
@@ -13,6 +15,8 @@
 [Report a bug](https://github.com/sldrug/BLACK-PSP/issues/new?template=bug.yml) · Reports are public. Include the version and model. Keep personal information, ISO files, game data and saves private.
 
 ## RU
+
+**1.2.1** добавляет итальянский текст. Существующая настройка итальянской озвучки относится к первому брифингу. На PSP-1000 игра по мере необходимости читает ресурсы из `RAM32.PAK`. Данные из оперативной памяти в этот файл не записывает.
 
 - **PSP-1000 Beta.** Нужна сборка на 32 МиБ с файлом `RAM32.PAK`. Во время чтения карты возможны паузы. Сохраните резервную копию прогресса.
 - **Производительность и графика.** В тяжёлых боях возможны просадки. Края отдалённых объектов иногда мерцают при поворотах. В ролике из PPSSPP у бойцов на всех дистанциях повышенная детализация. При ручном прицеливании игра может показать одного противника у перекрестия детальнее, в том числе в оптике 2× и 5×.

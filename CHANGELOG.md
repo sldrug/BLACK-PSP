@@ -3,6 +3,13 @@
 [English](README.md) · [Русский](README.ru.md) · [Gameplay / Геймплей](Gallery.md)
 
 
+## [BLACK PSP 1.2.1 · PAKStudio 0.4.1](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.2.1)
+
+- Italian menus, objectives, tutorials and cutscene subtitles. The first briefing has separate captions for each audio track. Existing audio and gameplay are unchanged.
+- В меню, заданиях, обучении и субтитрах появился итальянский язык. Для каждой из двух звуковых дорожек первого брифинга предусмотрены свои субтитры. Озвучка и игровой процесс остались прежними.
+
+[Update from 1.2](Update.md#en) · [Как обновиться с 1.2](Update.md#ru)
+
 ## [BLACK PSP 1.2 · PAKStudio 0.4.0](https://github.com/sldrug/BLACK-PSP/releases/tag/v1.2)
 
 [Upgrade / Обновление](Update.md) · [Trailer](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update.mp4) · [Трейлер](https://github.com/sldrug/BLACK-PSP/releases/download/v1.2/BLACK-PSP-1.2-Update-RU.mp4)
